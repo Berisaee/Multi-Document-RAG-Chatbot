@@ -1,0 +1,9 @@
+status='pulling manifest' completed=None total=None digest=None
+status='pulling 6a0746a1ec1a' completed=4661211424 total=4661211424 digest='sha256:6a0746a1ec1aef3e7ec53868f220ff6e389f6f8ef87a01d77c96807de94ca2aa'
+status='pulling 4fa551d4f938' completed=12403 total=12403 digest='sha256:4fa551d4f938f68b8c1e6afa9d28befb70e3f33f75d0753248d530364aeea40f'
+status='pulling 8ab4849b038c' completed=254 total=254 digest='sha256:8ab4849b038cf0abc5b1c9b8ee1443dca6b93a045c2272180d985126eb40bf6f'
+status='pulling 577073ffcc6c' completed=110 total=110 digest='sha256:577073ffcc6ce95b9981eacc77d1039568639e5638e83044994560d9ef82ce1b'
+status='pulling 3f8eb4da87fa' completed=485 total=485 digest='sha256:3f8eb4da87fa7a3c9da615036b0dc418d31fef2a30b115ff33562588b32c691d'
+status='verifying sha256 digest' completed=None total=None digest=None
+status='writing manifest' completed=None total=None digest=None
+status='success' completed=None total=None digest=None
