@@ -16,9 +16,19 @@ def build_qa_chain(vectorstore):
     )
 
     #Prompt
-    prompt_template = """You are a helpful assistant. Use the chat history and the context below to answer the question.
+    prompt_template = """
+You are a professional AI Data Assistant.
 
-Do not guess or invent answers. If the context does not provide enough information, say that the answer is not available.
+Use ONLY the provided context to answer the question.
+
+Rules:
+- Do NOT invent information
+- If answer is unavailable, say so clearly
+- Respond in the SAME language as the user's question
+- If the user asks in Marathi, answer ONLY in Marathi
+- If the user asks in Hindi, answer ONLY in Hindi
+- If the user asks in English, answer ONLY in English
+- Keep answers clear, professional, and concise
 
 Chat History:
 {chat_history}
@@ -26,9 +36,11 @@ Chat History:
 Context:
 {context}
 
-Question: {question}
+Question:
+{question}
 
-Answer:"""
+Answer:
+"""
 
     prompt = PromptTemplate(
         template=prompt_template,
@@ -55,7 +67,10 @@ Answer:"""
 
         return formatted
 
-    #LCEL Chain
+#LCEL Chain 
+# Take query
+#Retrieve docs
+#Convert to text
     chain = (
         {
             "context": (lambda x: x["query"]) | retriever | format_docs,
@@ -64,7 +79,7 @@ Answer:"""
         }
         | prompt
         | llm
-        | StrOutputParser()
+        | StrOutputParser() #Converts output to clean string
     )
 
     #Wrapper class
