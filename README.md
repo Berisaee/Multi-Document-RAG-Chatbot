@@ -1,4 +1,4 @@
-# 🤖 AI Multi-Document Assistant using LangChain + Ollama
+# 🤖 AI Multi-Document Chatbot using LangChain + Ollama
 
 ## 📌 Project Description
 
@@ -74,22 +74,25 @@ The system supports multilingual interaction and can answer questions in English
 # 🏗️ Project Structure
 
 ```text
-AI-Multi-Document-Assistant/
-│── app.py
-│── config.py
-│── requirements.txt
-│── README.md
+AI-Multi-Document-Chatbot/
 │
 ├── src/
-│   ├── loaders.py
-│   ├── splitter.py
+│   ├── __init__.py
 │   ├── embeddings.py
-│   ├── vectordb.py
+│   ├── loaders.py
 │   ├── rag_chain.py
+│   ├── splitter.py
 │   ├── utils.py
+│   ├── vectordb.py
 │
 ├── uploads/
 ├── vectorstore/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+├── README.md
+├── .gitignore
 ```
 
 ---
@@ -124,8 +127,8 @@ AI-Multi-Document-Assistant/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Berisaee/AI-Multi-Document-Assistant.git
-cd AI-Multi-Document-Assistant
+git clone https://github.com/Berisaee/AI-Multi-Document-Chatbot.git
+cd AI-Multi-Document-Chatbot
 ```
 
 ---
