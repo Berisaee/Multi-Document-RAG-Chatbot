@@ -124,7 +124,7 @@ AI-Multi-Document-Assistant/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Berisaee/AI-Multi-Document-Assistant.git
 cd AI-Multi-Document-Assistant
 ```
 
@@ -218,31 +218,6 @@ The chatbot supports multilingual interactions such as:
 - Graph-based analytics
 - Cloud deployment support
 - User authentication system
-
----
-
-# 📚 References / Bibliography
-
-1. LangChain Documentation  
-   https://docs.langchain.com/
-
-2. Ollama Documentation  
-   https://ollama.com/
-
-3. FAISS Documentation  
-   https://github.com/facebookresearch/faiss
-
-4. Streamlit Documentation  
-   https://docs.streamlit.io/
-
-5. Sentence Transformers  
-   https://www.sbert.net/
-
-6. Pandas Documentation  
-   https://pandas.pydata.org/docs/
-
-7. Retrieval-Augmented Generation (RAG) Research Paper  
-   https://arxiv.org/abs/2005.11401
 
 ---
 
