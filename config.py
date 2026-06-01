@@ -2,15 +2,15 @@ import os
 
 #MODEL SETTINGS
 #LLM for answer generation
-LLM_MODEL = "llama3.2:3b"
+LLM_MODEL = "mistral:7b"
 
 #Embedding model for vector creation
-EMBEDDING_MODEL = "nomic-embed-text:latest"
+EMBEDDING_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
 
 
 #CHUNK SETTINGS
-CHUNK_SIZE = 800
-CHUNK_OVERLAP = 100
+CHUNK_SIZE = 800 
+CHUNK_OVERLAP = 100 
 
 
 #PATHS
@@ -19,4 +19,12 @@ VECTOR_DB_DIR = "vectorstore/faiss_index"
 
 
 #SUPPORTED FILE TYPES
-SUPPORTED_EXTENSIONS = [".csv", ".xlsx", ".xls", ".json", ".txt"]
+SUPPORTED_EXTENSIONS = [
+    ".csv",
+    ".xlsx",
+    ".xls",
+    ".json",
+    ".txt",
+    ".pdf",
+    ".docx"
+]
