@@ -207,8 +207,6 @@ The chatbot supports multilingual interactions such as:
 - Gujarati
 - Other supported languages
 
-```
-
 ---
 
 # 📈 Future Scope
@@ -267,4 +265,4 @@ This project demonstrates how modern AI technologies such as:
 - Embeddings
 - Retrieval-Augmented Generation (RAG)
 
-Can be combined to build intelligent document-based AI assistants capable of understanding and answering questions from multiple data sources efficiently.
+can be combined to build intelligent document-based AI assistants capable of understanding and answering questions from multiple data sources efficiently.
